@@ -1,0 +1,25 @@
+{
+  "title": "ASUS Control",
+  "common": {
+    "close": "Close",
+    "unavailable": "Unavailable"
+  },
+  "panel": {
+    "fan_profile": "Fan profile",
+    "graphics_mode": "Graphics mode"
+  },
+  "profile": {
+    "quiet": "Quiet",
+    "balanced": "Balanced",
+    "performance": "Performance"
+  },
+  "graphics": {
+    "integrated": "Integrated",
+    "hybrid": "Hybrid"
+  },
+  "notification": {
+    "fan_failed": "Failed to switch the fan profile to {profile}.",
+    "graphics_failed": "Failed to switch the graphics mode to {mode}.",
+    "logout_failed": "The graphics mode was changed, but the Niri logout confirmation could not be opened."
+  }
+}

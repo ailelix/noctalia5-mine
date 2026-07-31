@@ -1,0 +1,7 @@
+{
+  "title": "Proxy",
+  "notification": {
+    "enable_failed": "Failed to switch from WireGuard to Sing-box.",
+    "disable_failed": "Failed to switch from Sing-box to WireGuard."
+  }
+}

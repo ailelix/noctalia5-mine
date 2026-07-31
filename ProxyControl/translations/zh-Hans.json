@@ -1,0 +1,7 @@
+{
+  "title": "代理",
+  "notification": {
+    "enable_failed": "无法从 WireGuard 切换到 Sing-box。",
+    "disable_failed": "无法从 Sing-box 切换到 WireGuard。"
+  }
+}

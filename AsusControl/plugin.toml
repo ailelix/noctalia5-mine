@@ -1,0 +1,27 @@
+id = "ailelix/asus-control"
+name = "ASUS Control"
+version = "0.1.1"
+plugin_api = 3
+author = "Ailelix"
+license = "MIT"
+description = "Control ASUS fan profiles and graphics modes from the Noctalia bar."
+icon = "settings"
+tags = ["hardware", "bar", "panel", "niri"]
+dependencies = ["asusctl", "supergfxctl", "niri"]
+
+[[service]]
+id = "service"
+entry = "service.luau"
+
+[[widget]]
+id = "widget"
+entry = "widget.luau"
+
+[[panel]]
+id = "panel"
+entry = "panel.luau"
+width = 420
+height = 270
+placement = "attached"
+position = "auto"
+open_near_click = true

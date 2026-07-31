@@ -1,0 +1,14 @@
+id = "ailelix/proxy-control"
+name = "Proxy Control"
+version = "0.1.0"
+plugin_api = 3
+author = "Ailelix"
+license = "MIT"
+description = "Switch between Sing-box and WireGuard from the Control Center."
+icon = "route"
+tags = ["network", "privacy", "shortcut", "system", "utility"]
+dependencies = ["sudo", "systemctl", "sing-box", "wg-quick"]
+
+[[shortcut]]
+id = "toggle"
+entry = "shortcut.luau"

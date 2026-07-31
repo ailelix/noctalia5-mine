@@ -1,0 +1,25 @@
+{
+  "title": "ASUS 控制",
+  "common": {
+    "close": "关闭",
+    "unavailable": "不可用"
+  },
+  "panel": {
+    "fan_profile": "风扇模式",
+    "graphics_mode": "显卡模式"
+  },
+  "profile": {
+    "quiet": "安静",
+    "balanced": "平衡",
+    "performance": "性能"
+  },
+  "graphics": {
+    "integrated": "集成显卡",
+    "hybrid": "混合模式"
+  },
+  "notification": {
+    "fan_failed": "无法将风扇模式切换为 {profile}。",
+    "graphics_failed": "无法将显卡模式切换为 {mode}。",
+    "logout_failed": "显卡模式已经切换，但无法打开 Niri 的登出确认。"
+  }
+}
